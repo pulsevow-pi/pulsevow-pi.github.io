@@ -1,0 +1,28 @@
+{
+  "verifier": "z3-solver",
+  "project": "PulseVow Pi",
+  "invariants_proved": 4,
+  "proofs": [
+    {
+      "name": "zero_leak_pool_conservation",
+      "result": "UNSAT (PROVED)",
+      "counterexamples": 0
+    },
+    {
+      "name": "completer_never_loses_principal",
+      "result": "UNSAT (PROVED)",
+      "counterexamples": 0
+    },
+    {
+      "name": "zero_completers_full_safe_refund",
+      "result": "UNSAT (PROVED)",
+      "counterexamples": 0
+    },
+    {
+      "name": "duplicate_day_checkin_idempotent",
+      "result": "UNSAT (PROVED)",
+      "counterexamples": 0
+    }
+  ],
+  "status": "PROVED"
+}
